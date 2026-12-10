@@ -1,5 +1,27 @@
 # gitbook
 
+## 0.31.0
+
+### Minor Changes
+
+- 4229dee: Show an annotation its author marked as a note behind an info icon after its text, instead of underlining the text as a definition.
+- 6ec1565: Show a card's cover image as a small icon above its fields when the cards view uses the icon cover style.
+- 9fd6486: Use the site's description, when it has one, as the summary at the top of llms.txt and as the meta description of pages that don't have their own.
+
+### Patch Changes
+
+- 8c102d3: Serve the published-docs MCP endpoint independently of the Connect with MCP page action.
+- 0603e63: Add a `background` option to the Docs Embed. Set it to `plain` to remove the radial gradient at the bottom of the frame. It works with the standalone script's `configure`, `frame.configure` and `<GitBookFrame>` props.
+- 3fb4da4: Switch content tabs with the arrow keys, Home and End, show which tab has keyboard focus, and move Tab from the tabs to the shown panel.
+- 2977b1d: Add automatic Article JSON-LD structured data to indexable published pages.
+- 8ab1625: Render social preview images and site icons with Takumi instead of `next/og`, and show right-to-left page titles in social preview images.
+- 6e67824: Fix sidebar group titles showing their own gradient box with the gradient theme.
+- 83276bc: Let content on wide pages without a sidebar span the header's width.
+- Updated dependencies [0603e63]
+- Updated dependencies [8ab1625]
+  - @gitbook/embed@0.9.0
+  - @gitbook/fonts@0.2.0
+
 ## 0.30.0
 
 ### Minor Changes
